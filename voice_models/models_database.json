@@ -1,0 +1,24 @@
+{
+  "model_1756662543": {
+    "id": "model_1756662543",
+    "name": "Donald Trump",
+    "description": "Trump's voice from political speeches",
+    "audio_file": "trump_speech.wav",
+    "audio_path": "voice_models\\model_1756662543\\trump_speech.wav",
+    "file_size_mb": 8.78,
+    "created_at": "2025-08-31T18:49:03.250309",
+    "last_used": "2025-08-31T23:20:29.631011",
+    "usage_count": 4
+  },
+  "model_1756677189": {
+    "id": "model_1756677189",
+    "name": "Junaid Akram",
+    "description": "",
+    "audio_file": "1756677189_The_Only_Competition_is_You_vs_Yourself___Ask_Ganjiswag_77___Junaid_Akram_Clips.mp3",
+    "audio_path": "voice_models\\model_1756677189\\1756677189_The_Only_Competition_is_You_vs_Yourself___Ask_Ganjiswag_77___Junaid_Akram_Clips.mp3",
+    "file_size_mb": 4.69,
+    "created_at": "2025-08-31T22:53:10.051935",
+    "last_used": "2025-08-31T23:16:48.997334",
+    "usage_count": 2
+  }
+}
