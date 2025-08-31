@@ -66,10 +66,9 @@ uploads/*.ogg
 voice_models/*/
 !voice_models/models_database.json
 
-# TTS cache
-TTS/.models.json
-TTS/tts_models/
-TTS/vocoder_models/
+# TTS library (downloaded by setup script)
+TTS/
+TTS.zip
 
 # Environment variables
 .env

@@ -16,27 +16,30 @@ A modern web-based voice cloning application that allows you to upload audio fil
 
 ### Prerequisites
 
-- Python 3.10 (required for compatibility)
+- Python 3.9-3.11 (required for compatibility)
 - Windows 10/11 (tested on Windows)
-- Internet connection (for model downloads)
+- Internet connection (for library downloads)
 
 ### Installation
 
 1. **Clone the repository**
-
    ```bash
-   git clone https://github.com/yourusername/voice-cloning-dashboard.git
-   cd voice-cloning-dashboard
+   git clone https://github.com/SardarBilal421/voice_cloning_with_coqui-tts.git
+   cd voice_cloning_with_coqui-tts
    ```
 
-2. **Install dependencies**
-
+2. **Run the setup script**
    ```bash
-   pip install -r requirements.txt
+   python setup.py
    ```
+   
+   This script will:
+   - Download the Coqui TTS library from GitHub
+   - Install all required Python dependencies
+   - Set up the project structure
+   - Configure environment variables
 
 3. **Run the application**
-
    ```bash
    python app.py
    ```
@@ -77,16 +80,20 @@ A modern web-based voice cloning application that allows you to upload audio fil
 
 ```
 voice-cloning-dashboard/
-├── app.py                 # Main Flask application
-├── requirements.txt       # Python dependencies
-├── README.md             # This file
+├── setup.py              # Setup script to download TTS and install dependencies
+├── app.py                # Main Flask application
+├── demo.py               # Demo script for testing
+├── requirements.txt      # Python dependencies
+├── README.md            # This file
+├── .gitignore           # Git ignore rules
+├── LICENSE              # MIT License
 ├── templates/
-│   └── dashboard.html    # Web dashboard template
-├── uploads/              # Temporary upload storage
-├── outputs/              # Generated audio files
-├── voice_models/         # Voice model storage
+│   └── dashboard.html   # Web dashboard template
+├── uploads/             # Temporary upload storage
+├── outputs/             # Generated audio files
+├── voice_models/        # Voice model storage
 │   └── models_database.json
-└── TTS/                  # Coqui TTS library
+└── TTS/                 # Coqui TTS library (downloaded by setup script)
 ```
 
 ## 🎤 Voice Cloning Technology

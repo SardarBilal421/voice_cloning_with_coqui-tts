@@ -12,13 +12,24 @@ import uuid
 from datetime import datetime
 from pathlib import Path
 
-# Add TTS to path
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'TTS'))
+# Add TTS to Python path
+tts_path = os.path.join(os.path.dirname(__file__), 'TTS')
+if os.path.exists(tts_path):
+    sys.path.insert(0, tts_path)
+else:
+    print("❌ TTS library not found!")
+    print("💡 Please run 'python setup.py' first to download and install the TTS library")
+    sys.exit(1)
 
-from flask import Flask, render_template, request, jsonify, send_file, redirect, url_for, flash
-from werkzeug.utils import secure_filename
-import soundfile as sf
-from TTS.api import TTS
+try:
+    from flask import Flask, render_template, request, jsonify, send_file, redirect, url_for, flash
+    from werkzeug.utils import secure_filename
+    import soundfile as sf
+    from TTS.api import TTS
+except ImportError as e:
+    print(f"❌ Import error: {e}")
+    print("💡 Please run 'python setup.py' first to install all dependencies")
+    sys.exit(1)
 
 app = Flask(__name__)
 app.secret_key = 'your-secret-key-here'
