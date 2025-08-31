@@ -23,23 +23,27 @@ A modern web-based voice cloning application that allows you to upload audio fil
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/SardarBilal421/voice_cloning_with_coqui-tts.git
    cd voice_cloning_with_coqui-tts
    ```
 
 2. **Run the setup script**
+
    ```bash
    python setup.py
    ```
-   
+
    This script will:
+
    - Download the Coqui TTS library from GitHub
    - Install all required Python dependencies
    - Set up the project structure
    - Configure environment variables
 
 3. **Run the application**
+
    ```bash
    python app.py
    ```
